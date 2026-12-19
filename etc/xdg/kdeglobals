@@ -1,7 +1,8 @@
 [KDE]
 LookAndFeelPackage=com.endeavouros.breezedarkeos.desktop
+DefaultLightLookAndFeel=com.endeavouros.breezelighteos.desktop
+DefaultDarkLookAndFeel=com.endeavouros.breezedarkeos.desktop
 
 [General]
 AccentColor=146,110,228
 LastUsedCustomAccentColor=146,110,228
-
